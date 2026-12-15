@@ -1,6 +1,6 @@
-# AI Verification Observatory
+# OLAV: Open Lab for AI Verification
 
-A neutral place for open source work on AI verification. Teams from different organisations share benchmarks, research experiments, prototypes and what they learn, so the field stops working in fragments.
+Formerly the AI Verification Observatory. A neutral place for open source work on AI verification. Teams from different organisations share benchmarks, research experiments, prototypes and what they learn, so the field stops working in fragments.
 
 AI capability is measured in public, on shared benchmarks. Whether an AI system's use can be checked by a third party mostly is not. We want verification to have its own visible, comparable progress: proofs and checks that get cheaper, faster, sounder and harder to fool, measured where anyone can inspect the method.
 
@@ -24,7 +24,7 @@ AI capability is measured in public, on shared benchmarks. Whether an AI system'
 
 | Track | Question | Projects | Status |
 |---|---|---|---|
-| Proof of inference | What does it cost to prove a reply came from a committed model, and what does each proof establish? | [Inference Proofs](https://github.com/OpenLabAIVerification/inference-proofs): benchmark for provable LLM inference, in the spirit of [Ethproofs](https://ethproofs.org/), with divisions and peer review borrowed from [MLPerf](https://mlcommons.org/) | Release candidate v0.1 at [inferenceproofs.ai](https://www.inferenceproofs.ai). SASH zk-inference-prover (Llama 3.1 8B) and FlashProve (Llama 4 Maverick) on their native workloads, with vLLM serving reference rows, on NVIDIA H200. Every number is at tier `reported`. |
+| Proof of inference | What does it cost to prove a reply came from a committed model, and what does each proof establish? | [Inference Proofs](https://github.com/OpenLabAIVerification/inference-proofs): benchmark for provable LLM inference, in the spirit of [Ethproofs](https://ethproofs.org/), with divisions and peer review borrowed from [MLPerf](https://mlcommons.org/) | Release v1.0 at [inferenceproofs.ai](https://www.inferenceproofs.ai): a Level 1 ladder of three open-weights models, with FlashProve (Llama 4 Maverick), SASH zk-inference-prover (Llama 3.1 8B) and DeepProve (GPT-2) next to vLLM serving reference rows on NVIDIA H200. No two systems share a rung yet, so none is ranked. Every number is at tier `reported`. |
 | Memory exhaustion | Can a verifier tell that an accelerator's memory is fully occupied by a declared workload, leaving none for an undeclared one? | [poc-memory-exhaustion](https://github.com/OpenLabAIVerification/poc-memory-exhaustion) | Scaffold. Open to other approaches. |
 
 The full map of tracks, projects and findings is in the [knowledge base index](https://github.com/OpenLabAIVerification/knowledge-base/blob/main/index.md).
