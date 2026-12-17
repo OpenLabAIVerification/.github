@@ -4,6 +4,8 @@ Open source work on checking what AI systems and AI compute actually did. People
 
 AI capability is measured in public, on shared benchmarks. Whether a third party can check how a model or a data centre was used mostly is not. We want verification to make visible progress too: checks that get cheaper, faster and harder to fool, measured where anyone can inspect the method.
 
+**Join the conversation on [Discord](https://discord.gg/yk6SH6EU8n)**: questions, results, community calls and livestreams.
+
 ## Projects
 
 ### Benchmarks
@@ -58,6 +60,7 @@ A light consortium, convened by Lucid Computing, which also sponsors benchmark c
 
 ## Get involved
 
+- Everyone: [join the Discord](https://discord.gg/yk6SH6EU8n), say hi in #introductions and ask anything in #ask-anything. No question is too basic.
 - Research teams: bring an experiment. [Open an issue](https://github.com/OpenLabAIVerification/knowledge-base/issues) with the question, the approach and your GitHub handle, and we create the repository.
 - Prover teams: get a row on Inference Proofs. The [adapter guide](https://github.com/OpenLabAIVerification/inference-proofs/blob/main/systems/README.md) covers it.
 - Cryptographers and security researchers: attack a mechanism. Claim cards, negative controls and each project's adversary section are where review matters most. Breaks in other teams' systems go to them privately first.
