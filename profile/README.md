@@ -1,5 +1,7 @@
 # OLAV: Open Lab for AI Verification
 
+**English** | [简体中文](https://github.com/OpenLabAIVerification/.github/blob/main/profile/README.zh-CN.md)
+
 Open source work on checking what AI systems and AI compute actually did. People from several teams publish benchmarks, experiments, prototypes and attacks here, with the evidence behind each result and the results that did not work.
 
 AI capability is measured in public, on shared benchmarks. Whether a third party can check how a model or a data centre was used mostly is not. We want verification to make visible progress too: checks that get cheaper, faster and harder to fool, measured where anyone can inspect the method.
